@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "slug": "vitamin-d3",
+    "name": "Vitamin D3 Supplement",
+    "price": 200,
+    "description": "Essential for bone health and immune support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 2,
+    "slug": "multivitamin",
+    "name": "Multivitamin Complex",
+    "price": 201,
+    "description": "Complete daily nutrition in one tablet.",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 3,
+    "slug": "vitamin-c",
+    "name": "Vitamin C 1000mg",
+    "price": 202,
+    "description": "Boosts immunity and collagen production.",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=400&fit=crop&crop=center"
+
+  },
+  {
+    "id": 4,
+    "slug": "omega-3",
+    "name": "Omega-3 Fish Oil",
+    "price": 203,
+    "description": "Supports heart and brain health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 5,
+    "slug": "calcium-magnesium",
+    "name": "Calcium + Magnesium",
+    "price": 204,
+    "description": "Essential minerals for bone strength.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 6,
+    "slug": "probiotics",
+    "name": "Probiotic Supplement",
+    "price": 205,
+    "description": "Supports digestive health and immunity.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 7,
+    "slug": "vitamin-b-complex",
+    "name": "Vitamin B Complex",
+    "price": 206,
+    "description": "Energy metabolism and nervous system support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 8,
+    "slug": "collagen-peptides",
+    "name": "Collagen Peptides",
+    "price": 207,
+    "description": "Supports skin, hair, and joint health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 9,
+    "slug": "iron-supplement",
+    "name": "Iron Supplement",
+    "price": 208,
+    "description": "Essential for red blood cell formation.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 10,
+    "slug": "zinc-supplement",
+    "name": "Zinc Supplement",
+    "price": 209,
+    "description": "Immune system and wound healing support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 11,
+    "slug": "vitamin-e",
+    "name": "Vitamin E Antioxidant",
+    "price": 210,
+    "description": "Powerful antioxidant for skin health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 12,
+    "slug": "magnesium-citrate",
+    "name": "Magnesium Citrate",
+    "price": 211,
+    "description": "Highly absorbable magnesium supplement.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 13,
+    "slug": "vitamin-k2",
+    "name": "Vitamin K2 MK-7",
+    "price": 212,
+    "description": "Supports bone health and calcium metabolism.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 14,
+    "slug": "ashwagandha",
+    "name": "Ashwagandha Root",
+    "price": 213,
+    "description": "Adaptogenic herb for stress relief.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 15,
+    "slug": "turmeric-curcumin",
+    "name": "Turmeric Curcumin",
+    "price": 214,
+    "description": "Anti-inflammatory and antioxidant benefits.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 16,
+    "slug": "vitamin-a",
+    "name": "Vitamin A Palmitate",
+    "price": 215,
+    "description": "Essential for vision and immune function.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 17,
+    "slug": "coenzyme-q10",
+    "name": "Coenzyme Q10",
+    "price": 216,
+    "description": "Energy production and heart health support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 18,
+    "slug": "melatonin",
+    "name": "Melatonin Supplement",
+    "price": 217,
+    "description": "Natural sleep aid and circadian rhythm support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 19,
+    "slug": "biotin",
+    "name": "Biotin 10000mcg",
+    "price": 218,
+    "description": "Supports hair, skin, and nail health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 20,
+    "slug": "chromium-picolinate",
+    "name": "Chromium Picolinate",
+    "price": 219,
+    "description": "Supports blood sugar metabolism.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 21,
+    "slug": "selenium",
+    "name": "Selenium Supplement",
+    "price": 220,
+    "description": "Antioxidant mineral for thyroid health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 22,
+    "slug": "iodine",
+    "name": "Iodine Supplement",
+    "price": 221,
+    "description": "Essential for thyroid hormone production.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 23,
+    "slug": "l-theanine",
+    "name": "L-Theanine",
+    "price": 222,
+    "description": "Promotes relaxation and mental clarity.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 24,
+    "slug": "milk-thistle",
+    "name": "Milk Thistle Extract",
+    "price": 223,
+    "description": "Liver health and detoxification support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 25,
+    "slug": "vitamin-d3-k2",
+    "name": "Vitamin D3 + K2",
+    "price": 224,
+    "description": "Combined formula for bone and cardiovascular health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 26,
+    "slug": "electrolyte-powder",
+    "name": "Electrolyte Powder",
+    "price": 225,
+    "description": "Hydration and mineral balance support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 27,
+    "slug": "krill-oil",
+    "name": "Krill Oil Omega-3",
+    "price": 226,
+    "description": "Sustainable source of omega-3 fatty acids.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 28,
+    "slug": "vitamin-b12",
+    "name": "Vitamin B12 Sublingual",
+    "price": 227,
+    "description": "Essential B vitamin for energy and nerve health.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 29,
+    "slug": "green-tea-extract",
+    "name": "Green Tea Extract",
+    "price": 228,
+    "description": "Antioxidant-rich extract for metabolism support.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  },
+  {
+    "id": 30,
+    "slug": "mct-oil",
+    "name": "MCT Oil Powder",
+    "price": 229,
+    "description": "Quick energy source and ketone production.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop&crop=center"
+  }
+]
